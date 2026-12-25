@@ -5,8 +5,8 @@ export const useComplaints = () => useContext(ComplaintContext)
 export const STATUSES = ['Pending', 'In Progress', 'Resolved']
 export const CATEGORIES = ['Internet', 'Electricity', 'Classroom', 'Hostel', 'Other']
 
-// Demo API users are shown with local staff names
-const STAFF_NAMES = ['Ahmed Khan', 'Ayesha Malik', 'Bilal Hussain', 'Fatima Noor', 'Usman Tariq', 'Hina Shah', 'Hamza Iqbal', 'Sadia Aslam', 'Imran Qureshi', 'Zainab Ali']
+
+const STAFF_NAMES = ['Ahmed Khan', 'Salman Malik', 'Bilal Hussain', 'Fatima Noor', 'Usman Tariq', 'Hina Shah', 'Hamza Iqbal', 'Sadia Aslam', 'Imran Qureshi', 'Zainab Ali']
 
 const sample = [
   { id: 101, name: 'Ali Raza', title: 'Wi-Fi not working in Lab 2', category: 'Internet', priority: 'High', description: 'No connection since Monday.', status: 'Pending', staff: '', date: '2026-12-21' },
